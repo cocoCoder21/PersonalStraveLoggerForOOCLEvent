@@ -1,0 +1,7 @@
+.env
+strava_tokens.json
+submitted_activities.json
+strava_activities.csv
+strava_logger.log
+error_*.png
+__pycache__/
